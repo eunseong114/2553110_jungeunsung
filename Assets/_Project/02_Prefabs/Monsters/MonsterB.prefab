@@ -383,6 +383,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4171b6ea9cb5b7b44abb9a172329f487, type: 3}
   - {fileID: 21300000, guid: 7610e44210efa7b48b2df577881f018a, type: 3}
   - {fileID: 21300000, guid: 6c4f3a14cc7481047bbab48dd9109044, type: 3}
+  - {fileID: 21300000, guid: 0671a04916555794ab365d6526a9c8a1, type: 3}
+  - {fileID: 21300000, guid: ac735de975ff27a4da16c905079572ee, type: 3}
+  - {fileID: 21300000, guid: 2e1dc62d34512ab44a4bc57918c7a1da, type: 3}
   reverseWalkFrameOrder: 1
   idleFrameTimes: []
   walkFrameTimes: []
