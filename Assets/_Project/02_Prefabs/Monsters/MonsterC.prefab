@@ -189,8 +189,18 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 16adabf803243ce4e8446cf496786e32, type: 3}
   - {fileID: 21300000, guid: 48adcdbde36f7ae4eab65a7a9630cf43, type: 3}
   - {fileID: 21300000, guid: 52c6f339efdb9d243b668588773bb904, type: 3}
+  - {fileID: 21300000, guid: 9e7d8bddb41ed274cb91737be6e87f60, type: 3}
+  - {fileID: 21300000, guid: 85bca9cf83dd13249b882f5fadffae9d, type: 3}
+  - {fileID: 21300000, guid: 1c36c760824ac81418c13d8784030798, type: 3}
+  - {fileID: 21300000, guid: 6e568cc1754d4044fbb87239c5b4699f, type: 3}
+  - {fileID: 21300000, guid: c99a12a88120cd443a509f5ac10f8662, type: 3}
+  - {fileID: 21300000, guid: 0ce1fa2a81b0bd44b8c81ce7d853ec1a, type: 3}
   attack2ChargeFrames:
   - {fileID: 21300000, guid: 4080999ded3e10e45a6e1d2071b23204, type: 3}
+  - {fileID: 21300000, guid: 0465acbb31939564da396f1c72a0372b, type: 3}
+  - {fileID: 21300000, guid: 47ace3d2aed86ac468abd2641b178351, type: 3}
+  - {fileID: 21300000, guid: 8526f664ba2ac7c419ab995636d39928, type: 3}
+  - {fileID: 21300000, guid: 3fad45db7349e054682e410e80f3f04c, type: 3}
   attack2DashFrames:
   - {fileID: 21300000, guid: e5f3afeefb119aa438a0238437bf2f6f, type: 3}
   - {fileID: 21300000, guid: ce90a94cc2f82434b99b213584f53fe1, type: 3}
@@ -202,7 +212,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5ec38513cbdc84246b4c7733dd36cc6d, type: 3}
   - {fileID: 21300000, guid: 77c844da6607d684b9cea83b1775cd21, type: 3}
   - {fileID: 21300000, guid: b377bf1faffc340448e603579dc68fe4, type: 3}
-  - {fileID: 21300000, guid: fc1ce42fb67d6624c9f1f21468a3abc0, type: 3}
   projectileFrames:
   - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
   - {fileID: 21300000, guid: 3d3a7d0252b7a5f4e864560970f4ace4, type: 3}
@@ -211,7 +220,7 @@ MonoBehaviour:
   projectileTargetAimOffset: {x: 0, y: 1.25, z: 0}
   projectileScale: {x: 0.3, y: 0.3, z: 1}
   projectileSpeed: 8
-  attack1ProjectileFrame: 3
+  attack1ProjectileFrame: 6
   projectileAnimationFramesPerSecond: 12
   projectileFloorMask:
     serializedVersion: 2
